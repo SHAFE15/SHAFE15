@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Md. Saif Hasan Shafe" width="100%" />
+<img src="./hero.svg" alt="Md. Saif Hasan Shafe" width="100%" />
 
 <br/>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:saifhasanshafe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/SHAFE15?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:saifhasanshafe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/SHAFE15?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
-## ✦ About Me
+## `In [1]:` who_am_i()
 
 ```python
 shafe = {
@@ -25,7 +25,11 @@ shafe = {
 
 I turn data into useful insights, automate repetitive work, and build modern web apps.
 
-## 🛠️ Tech Stack
+## `In [2]:` my_pipeline()
+
+<img src="./pipeline.svg" alt="Collect, clean, analyze, ship" width="100%" />
+
+### Full toolbox
 
 **Languages & Web**
 
@@ -52,7 +56,7 @@ I turn data into useful insights, automate repetitive work, and build modern web
 ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 ![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square)
 
-## 📂 Featured Projects
+## `In [3]:` show_projects()
 
 <table>
 <tr>
@@ -101,14 +105,14 @@ Full-stack point of sale and inventory management, built backend-first.
 </tr>
 </table>
 
-## 📊 GitHub Analytics
+## `In [4]:` github.stats()
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=SHAFE15&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SHAFE15&theme=radical&hide_border=true&layout=compact" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=SHAFE15&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SHAFE15&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=SHAFE15&theme=radical&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=SHAFE15&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHAFE15&theme=react-dark&hide_border=true" alt="Contribution graph" width="100%" />
 
