@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/md-saif-hasan-shafe-7592a1290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/md-saif-hasan-shafe-7592a1290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:saifhasanshafe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/SHAFE15?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
@@ -109,12 +109,12 @@ Full-stack point of sale and inventory management, built backend-first.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=SHAFE15&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SHAFE15&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribution graph" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages" width="49%" />
 
 <img src="https://streak-stats.demolab.com/?user=SHAFE15&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHAFE15&theme=react-dark&hide_border=true" alt="Contribution graph" width="100%" />
 
 <br/>
 
