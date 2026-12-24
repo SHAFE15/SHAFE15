@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/md-saif-hasan-shafe-7592a1290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f766e?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:saifhasanshafe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/SHAFE15?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
